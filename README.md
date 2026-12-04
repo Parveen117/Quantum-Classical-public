@@ -1,5 +1,7 @@
 # Quantum-Classical Recognition Validation
 
+[![Public release checks](https://github.com/Parveen117/Quantum-Classical-public/actions/workflows/public-release-checks.yml/badge.svg?branch=main)](https://github.com/Parveen117/Quantum-Classical-public/actions/workflows/public-release-checks.yml?query=branch%3Amain)
+
 <!-- patent-status-notice:start -->
 > **Patent pending — rights reserved.** The repository owner confirms filed PCT and/or provisional patent applications in the related invention portfolio. This notice applies to subject matter supported by the applicable pending filings. Public disclosure is not intended to waive patent rights. Existing licences and permissions remain effective. See [PATENT_NOTICE.md](PATENT_NOTICE.md).
 <!-- patent-status-notice:end -->
