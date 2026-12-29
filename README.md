@@ -3,6 +3,14 @@
 <!-- latest-research-navigation:start -->
 **[29 December — robustness of retained operator memory](docs/MEMORY_MARGIN.md).** Across the three archived IBM backends, the full-memory model beats every compared reduced model under a conditional summary perturbation below 0.059401 MAE units each; all original numeric gates survive a common perturbation below the exact radius approximately 0.006403. [Exact certificate](docs/MEMORY_MARGIN_CERTIFICATE.json). No new hardware runs or statistical confidence claim.
 
+<!-- application-interpretation:start -->
+**One unified theory; this repository is a specialized application.** This repository specializes the Recognition Kernel Framework in quantum/classical model discrimination using archived hardware observations. For the major branches of the mathematical theory, foundational definitions, theorems and their proofs, start with [Publications](https://github.com/Parveen117/Publications/blob/main/README.md) and the [Recognition Kernel Framework](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/README.md). The application is a bridge to a particular problem, not a separate foundational theory.
+
+**Mathematical interpretation.** In the framework's proposed ontology, relations and change are primary descriptions: zero acts as a cut (a distinction), and the observer's recognition map determines which distinctions are visible. A complementary residue can preserve information omitted by that map. A present measurement can be insensitive to earlier operator order, even when a model retaining that history predicts observables differently. Complementary records and comparison with reduced models make the difference testable rather than treating the observed state as the entire process.
+
+**Logical causality and evidence.** Logical causality means that an admissible recognition or proof transition depends on its required prior distinctions and evidence; this need not assume a physical clock. The [memory-margin audit](docs/MEMORY_MARGIN.md) quantifies conditional robustness on archived hardware summaries. This is evidence about the compared models and their declared metrics; it is not a derivation of physical causal time, a new hardware experiment or a demonstration of quantum computational advantage. Exact proofs and executable certificates establish the stated mathematical or computational claims; empirical validation is a separate gate.
+<!-- application-interpretation:end -->
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
