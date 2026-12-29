@@ -1,6 +1,8 @@
 # Quantum-Classical Recognition Validation
 
 <!-- latest-research-navigation:start -->
+**[29 December — robustness of retained operator memory](docs/MEMORY_MARGIN.md).** Across the three archived IBM backends, the full-memory model beats every compared reduced model under a conditional summary perturbation below 0.059401 MAE units each; all original numeric gates survive a common perturbation below the exact radius approximately 0.006403. [Exact certificate](docs/MEMORY_MARGIN_CERTIFICATE.json). No new hardware runs or statistical confidence claim.
+
 
 **Company vision — Celextrix Private Limited:** [A coherence-based civilization](https://github.com/Parveen117/Parveen117/blob/main/VISION.md). This vision grows from the framework's existing mathematical results, documented physics models, executable trust certificates and applications. [Working foundations, reproduction and the path to engineering](https://github.com/Parveen117/Parveen117/blob/main/VISION.md#working-foundations-today) · Explore the evidence and technology outlook.
 
