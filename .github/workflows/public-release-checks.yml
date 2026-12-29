@@ -27,6 +27,11 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Run public release verifier
         run: python tools/verify_release.py
+      - name: Replay retained memory summary margins
+        run: |
+          python -B tools/audit_memory_margin.py --self-test
+          python -B tools/audit_memory_margin.py > /tmp/memory-margin.json
+          diff -u docs/MEMORY_MARGIN_CERTIFICATE.json /tmp/memory-margin.json
 
   qiskit-api-compatibility:
     name: Qiskit 2.5 API compatibility
