@@ -1,0 +1,71 @@
+{
+  "all_backends_full_vs_best_reduced_open_radius": "23760579069505601/400000000000000000",
+  "all_backends_full_vs_projection_erased_open_radius": "1973/4096",
+  "all_metric_gates_open_radius": "32014973958333/5000000000000000",
+  "cross_run_radii": {
+    "control_ceiling_stability": "45605468750000001/2000000000000000000",
+    "full_model_error": "317696463594863/6250000000000000",
+    "full_readout_stability": "6567/204800",
+    "projection_erased_stability": "244303385416666667/10000000000000000000",
+    "reset_signature": "32014973958333/5000000000000000",
+    "visible_matching": "718229166666667/40000000000000000"
+  },
+  "runs": [
+    {
+      "all_gates_open_radius": "32014973958333/5000000000000000",
+      "backend": "ibm_kingston",
+      "best_reduced_model": "pair_m23",
+      "full_vs_best_reduced_gap": "23760579069505601/200000000000000000",
+      "full_vs_no_memory_gap": "76110230068715017/200000000000000000",
+      "full_vs_projection_erased_radius": "1973/4096",
+      "radii": {
+        "control_ceiling": "42513020833333333/1000000000000000000",
+        "full_ledger_floor": "889/10240",
+        "full_model_error_ceiling": "11112508714548357/200000000000000000",
+        "full_readout_floor": "669/10240",
+        "full_vs_best_reduced": "23760579069505601/400000000000000000",
+        "projection_erased_ceiling": "123/2560",
+        "reset_signature": "32014973958333/5000000000000000",
+        "visible_matching": "718229166666667/40000000000000000"
+      }
+    },
+    {
+      "all_gates_open_radius": "23733723958333333/1000000000000000000",
+      "backend": "ibm_fez",
+      "best_reduced_model": "pair_m23",
+      "full_vs_best_reduced_gap": "6139523035153169/50000000000000000",
+      "full_vs_no_memory_gap": "1221943324570869/3125000000000000",
+      "full_vs_projection_erased_radius": "9756673177083333333/20000000000000000000",
+      "radii": {
+        "control_ceiling": "19059244791666667/500000000000000000",
+        "full_ledger_floor": "380777994791667/5000000000000000",
+        "full_model_error_ceiling": "317696463594863/6250000000000000",
+        "full_readout_floor": "397/5120",
+        "full_vs_best_reduced": "6139523035153169/100000000000000000",
+        "projection_erased_ceiling": "481282552083333333/10000000000000000000",
+        "reset_signature": "124381510416667/5000000000000000",
+        "visible_matching": "23733723958333333/1000000000000000000"
+      }
+    },
+    {
+      "all_gates_open_radius": "143375651041667/10000000000000000",
+      "backend": "ibm_marrakesh",
+      "best_reduced_model": "pair_m23",
+      "full_vs_best_reduced_gap": "1567206065414897/12500000000000000",
+      "full_vs_no_memory_gap": "38475846969405079/100000000000000000",
+      "full_vs_projection_erased_radius": "4901936848958333333/10000000000000000000",
+      "radii": {
+        "control_ceiling": "42350260416666667/1000000000000000000",
+        "full_ledger_floor": "1333/20480",
+        "full_model_error_ceiling": "3199267885744207/50000000000000000",
+        "full_readout_floor": "1663/20480",
+        "full_vs_best_reduced": "1567206065414897/25000000000000000",
+        "projection_erased_ceiling": "245930989583333333/5000000000000000000",
+        "reset_signature": "143375651041667/10000000000000000",
+        "visible_matching": "467203776041667/25000000000000000"
+      }
+    }
+  ],
+  "schema": "quantum-memory-summary-margin/1",
+  "source_byte_sha256": "0c57a43e37aaf63b1e6b00c0976779d391fadd2a91403760daf5292590cc3bdb"
+}
